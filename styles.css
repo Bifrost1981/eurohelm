@@ -414,6 +414,7 @@ svg { flex: none; }
   cursor: pointer;
 }
 .btn svg { width: 19px; height: 19px; }
+a.btn { text-decoration: none; }
 .btn:disabled { opacity: 0.45; cursor: default; }
 .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .btn-danger { background: var(--alarm); border-color: var(--alarm); color: var(--alarm-ink); }
